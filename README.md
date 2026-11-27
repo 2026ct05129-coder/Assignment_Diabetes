@@ -79,7 +79,7 @@ Random Forest use `class_weight="balanced"`.
 
 ## 3. GitHub repository link
 
-**Repository:** `<add your GitHub repository link here>`
+**Repository:** `https://github.com/2026ct05129-coder/Assignment_Diabetes`
 
 ```
 Assignment_Diabetes/
