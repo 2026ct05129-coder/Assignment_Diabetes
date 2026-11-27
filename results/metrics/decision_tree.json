@@ -1,0 +1,25 @@
+{
+  "model": "Decision Tree",
+  "Accuracy": 0.5986851507789053,
+  "AUC": 0.624223351511139,
+  "Precision": 0.12463418832845584,
+  "Recall": 0.5768924302788845,
+  "F1": 0.20498301245753114,
+  "MCC": 0.10305684749878305,
+  "train_seconds": 3.8,
+  "params": {
+    "ccp_alpha": "0.0",
+    "class_weight": "balanced",
+    "criterion": "gini",
+    "max_depth": "8",
+    "max_features": "None",
+    "max_leaf_nodes": "None",
+    "min_impurity_decrease": "0.0",
+    "min_samples_leaf": "50",
+    "min_samples_split": "2",
+    "min_weight_fraction_leaf": "0.0",
+    "monotonic_cst": "None",
+    "random_state": "42",
+    "splitter": "best"
+  }
+}

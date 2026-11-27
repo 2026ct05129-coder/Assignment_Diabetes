@@ -1,0 +1,20 @@
+{
+  "model": "kNN",
+  "Accuracy": 0.9102472488209232,
+  "AUC": 0.5726611725638462,
+  "Precision": 0.0,
+  "Recall": 0.0,
+  "F1": 0.0,
+  "MCC": -0.0026533758805222635,
+  "train_seconds": 2.9,
+  "params": {
+    "algorithm": "auto",
+    "leaf_size": "30",
+    "metric": "minkowski",
+    "metric_params": "None",
+    "n_jobs": "-1",
+    "n_neighbors": "25",
+    "p": "2",
+    "weights": "distance"
+  }
+}

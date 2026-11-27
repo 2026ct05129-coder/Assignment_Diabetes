@@ -1,0 +1,31 @@
+{
+  "model": "Random Forest (Ensemble)",
+  "Accuracy": 0.701300557381735,
+  "AUC": 0.652615724401241,
+  "Precision": 0.148859543817527,
+  "Recall": 0.4940239043824701,
+  "F1": 0.22878228782287824,
+  "MCC": 0.13482403014092734,
+  "train_seconds": 17.3,
+  "params": {
+    "bootstrap": "True",
+    "ccp_alpha": "0.0",
+    "class_weight": "balanced_subsample",
+    "criterion": "gini",
+    "max_depth": "12",
+    "max_features": "sqrt",
+    "max_leaf_nodes": "None",
+    "max_samples": "None",
+    "min_impurity_decrease": "0.0",
+    "min_samples_leaf": "20",
+    "min_samples_split": "2",
+    "min_weight_fraction_leaf": "0.0",
+    "monotonic_cst": "None",
+    "n_estimators": "300",
+    "n_jobs": "-1",
+    "oob_score": "False",
+    "random_state": "42",
+    "verbose": "0",
+    "warm_start": "False"
+  }
+}

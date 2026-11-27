@@ -1,0 +1,26 @@
+{
+  "model": "Logistic Regression",
+  "Accuracy": 0.656924396169787,
+  "AUC": 0.6466123886587256,
+  "Precision": 0.1371264838313549,
+  "Recall": 0.5338645418326693,
+  "F1": 0.21820550398957825,
+  "MCC": 0.1216213347406844,
+  "train_seconds": 13.1,
+  "params": {
+    "C": "0.5",
+    "class_weight": "balanced",
+    "dual": "False",
+    "fit_intercept": "True",
+    "intercept_scaling": "1",
+    "l1_ratio": "0.0",
+    "max_iter": "2000",
+    "n_jobs": "None",
+    "penalty": "deprecated",
+    "random_state": "42",
+    "solver": "lbfgs",
+    "tol": "0.0001",
+    "verbose": "0",
+    "warm_start": "False"
+  }
+}

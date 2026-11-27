@@ -1,0 +1,8 @@
+# Tested with Python 3.13, numpy 2.5, pandas 3.1, scikit-learn 1.9, matplotlib 3.11, seaborn 0.13
+# scikit-learn >= 1.2 is needed (OneHotEncoder sparse_output / min_frequency)
+numpy>=1.23
+pandas>=1.5
+scikit-learn>=1.2
+matplotlib>=3.6
+seaborn>=0.12
+joblib>=1.2
